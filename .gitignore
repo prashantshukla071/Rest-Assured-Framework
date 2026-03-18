@@ -1,0 +1,57 @@
+# Gitignore for REST Assured Framework
+
+# Maven
+target/
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+.m2/
+dependency-reduced-pom.xml
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Reports
+allure-results/
+allure-report/
+reports/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test
+test-output/
+.testng
+
+# Gradle
+.gradle/
+build/
+
+# Environment
+.env
+.env.local
+*.properties.local
+
+# Java
+*.class
+*.classpath
+
+# IntelliJ
+*.iml
+out/
